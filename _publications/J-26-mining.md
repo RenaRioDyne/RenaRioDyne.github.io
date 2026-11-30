@@ -12,7 +12,7 @@ toappear: false
 pages: 105506
 volume: 313
 month: December
-paperurl: "10.1016/j.ic.2026.105506"
+paperurl: "https://doi.org/10.1016/j.ic.2026.105506"
 slidesurl:
 codeurl:
 ---
