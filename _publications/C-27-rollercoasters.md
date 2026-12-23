@@ -12,16 +12,14 @@ toappear: true
 pages: 
 volume: 
 month: 
-paperurl: 
+paperurl: https://arxiv.org/abs/2611.26297
 slidesurl:
 codeurl:
 ---
 
 ## Definitions
 <strong>Rollercoaster:</strong> 
-let $k$ be an integer and $S$ be a permutation. A subsequence $R$ of $S$ is a $k$-rollercoaster if each maximal consecutive increase or decrease of $R$ have at least $k$ points.
-
-<br>
+let $k$ be an integer and $S$ be a permutation. A subsequence $R$ of $S$ is a $k$-rollercoaster if each maximal consecutive increase or decrease of $R$ have at least $k$ points.<br>
 <strong>Extremal function $f_k(n)$:</strong>
 Let $rc_k(S)$ be the length of the longest $k$-rollercoaster of $S$. The extremal function $f_k(n)$ is the minimum of $rc_k(S)$ over all sequences $S$ of length $n$.
 
