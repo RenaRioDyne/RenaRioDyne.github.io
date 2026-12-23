@@ -1,7 +1,7 @@
 ---
 title: "Exact guarantees and faster algorithms for k-rollercoasters"
 collection: publications
-date: 2027-06-16
+date: 2026-12-22
 type: conference
 venue: "CPM'27"
 year: 2027
