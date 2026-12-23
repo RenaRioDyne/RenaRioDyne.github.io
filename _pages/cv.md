@@ -18,7 +18,7 @@ a.uline {text-decoration:underline;}
 ## Employment
 ---
 
-**2026.10 -- 2027.06**<br>
+**2026.10 -- 2027.01**<br>
 Postdoctoral researcher at the University of Göttingen, Germany<br>
 
 ## Education
@@ -44,6 +44,7 @@ Yonsei University
 - **S. Kim**, Y.-S. Han, S.-K. Ko, and K. Salomaa. "On Simon's congruence closure of a string", Theoretical Computer Science 2023.<br>
 
 **Conference papers**<br>
+- **S. Kim** and F. Manea. "Exact guarantees and faster algorithms for k-rollercoasters", CPM 2027.<br>
 - **S. Kim**, H. Jin and Y.-S. Han. "Pattern matching under R-congruence", CIAA 2026.<br>
 - **S. Kim**, H. Hong, T. Lim, Y.-S. Han and K. Salomaa. "Decomposing regular languages under shuffle along trajectories", CIAA 2026.<br>
 - **S. Kim** and Y.-S. Han. “Pattern mining under Simon's congruence", DLT 2025.<br>
